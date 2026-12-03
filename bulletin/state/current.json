@@ -1,11 +1,12 @@
 {
  "id": "2026-12-05",
  "rev": "20261203T120536",
- "status": "proofed",
+ "status": "approved",
  "title": "Shabbat Vayesheb and Hanukkah 5787",
  "subject": "Shabbat Vayesheb and Hanukkah 5787 \u00b7 4\u20135 December 2026",
  "proofed_at": "20261203T120536",
  "proof_day": "2026-12-03",
  "send_day": "2026-12-04",
- "send_moment": "2026-12-04T06:00:00-05:00"
+ "send_moment": "2026-12-04T06:00:00-05:00",
+ "approved_at": "2026-12-03T13:20:47.877270-05:00"
 }
