@@ -1,0 +1,76 @@
+{
+ "plan": {
+  "halakhic_topic": "The complete Hallel of Hanukkah: why all eight days are days of full Hallel with a blessing (unlike Rosh Hodesh, where Hallel is custom and abridged), how Hallel is said on Shabbat Hanukkah when Musaf of Shabbat is added, and what happens when Rosh Hodesh Tebet falls within Hanukkah (10\u201311 December) \u2014 together with the Western Sephardic usage of Mizmor Shir Hanukkat HaBayit at Shaharit and the congregation's responses in Hallel as recorded in Keter Shem Tob",
+  "kst_queries": [
+   "Hallel for Rosh Hodesh and all other times of the year",
+   "Why we finish Hallel on Shabbat",
+   "Mizmor Shir Hanukat and Kave during Shaharit"
+  ],
+  "sefaria_refs_halakha": [
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:3",
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:4",
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:5",
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:6",
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:7",
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:12"
+  ],
+  "aggadic_topic": "\"And a man found him wandering in the field\" (Gen. 37:15): the nameless stranger who redirects Joseph toward his brothers at Dothan \u2014 the midrashic reading that he was an angel (Gabriel), and the lesson that the whole chain of descent into Egypt and eventual redemption turns on one unremarked encounter in an open field; a word for Hanukkah, when hidden providence works through small and overlooked things",
+  "sefaria_refs_aggada": [
+   "Rashi on Genesis 37:15:1",
+   "Bereshit Rabbah 84:14",
+   "Ramban on Genesis 37:15:1",
+   "Genesis 37:15",
+   "Genesis 37:17"
+  ]
+ },
+ "halakha_html": "<p>All eight days of Hanukka are days of the complete Hallel, said with its blessing, by the congregation and by a person praying alone. The Rambam counts eighteen such days in the year: the eight of Sukkot, the eight of Hanukka, the first day of Pesah, and Shabuot.<sup>1</sup> He takes care to explain that a blessing belongs over a rabbinic obligation when that obligation is certain. On Rosh Hodesh, Hallel is custom, said with passages skipped and without a blessing.<sup>2</sup> So on the two days of Rosh Hodesh Tebet that fall this week, the Hallel is the full one, with its blessing. In the oldest practice the reader called each line and the whole congregation answered Halleluya.<sup>3</sup></p><p>In London and Amsterdam, Mizmor Shir Hanukkat HaBayit is said among the morning psalms and again after the Sefer Torah is returned to the hekhal. In the Land of Israel and in the Syrian, Turkish and Egyptian congregations the psalms begin from Aromimkha as on any day, and the mizmor is said once, with its opening verse, after the Torah is returned.<sup>4</sup> A later authority held the single saying to be the better usage. Both customs are old, and both are kept with care.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Scroll.of.Esther.and.Hanukkah.3:5\">Mishneh Torah, Scroll of Esther and Hanukkah 3:5\u20133:6</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Scroll.of.Esther.and.Hanukkah.3:7\">Mishneh Torah, Scroll of Esther and Hanukkah 3:7</a> &nbsp; 3. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Scroll.of.Esther.and.Hanukkah.3:12\">Mishneh Torah, Scroll of Esther and Hanukkah 3:12</a> &nbsp; 4. Keter Shem Tob, vol. 2, pp. 521\u2013522</p>",
+ "aggada_html": "<p>Joseph is lost in a field, and a stranger asks him what he is looking for. Rashi says the man was the angel Gabriel.<sup>1</sup> The midrash counts three angels there, one for each time the verse says <em>the man</em>.<sup>2</sup> Ramban reads the scene closer to the ground. Joseph had wandered off the road and could honorably have turned home; the Holy One sent him a guide he never recognized, and what he took for chance was the counsel of the Eternal.<sup>3</sup> The pit, Egypt, the famine, the family kept alive \u2014 all of it rests on a short exchange with a man whose name we are never told.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Rashi.on.Genesis.37:15:1\">Rashi on Genesis 37:15</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Bereshit.Rabbah.84:14\">Bereshit Rabbah 84:14</a> &nbsp; 3. <a href=\"https://www.sefaria.org/Ramban.on.Genesis.37:15:1\">Ramban on Genesis 37:15</a></p>",
+ "halakha_citations": [
+  {
+   "display": "Mishneh Torah, Scroll of Esther and Hanukkah 3:5\u20133:6",
+   "sefaria_ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:5",
+   "kst": false
+  },
+  {
+   "display": "Mishneh Torah, Scroll of Esther and Hanukkah 3:7",
+   "sefaria_ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:7",
+   "kst": false
+  },
+  {
+   "display": "Mishneh Torah, Scroll of Esther and Hanukkah 3:12",
+   "sefaria_ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:12",
+   "kst": false
+  },
+  {
+   "display": "Keter Shem Tob, vol. 2, pp. 521\u2013522",
+   "sefaria_ref": null,
+   "kst": true
+  }
+ ],
+ "aggada_citations": [
+  {
+   "display": "Rashi on Genesis 37:15",
+   "sefaria_ref": "Rashi on Genesis 37:15:1",
+   "kst": false
+  },
+  {
+   "display": "Bereshit Rabbah 84:14",
+   "sefaria_ref": "Bereshit Rabbah 84:14",
+   "kst": false
+  },
+  {
+   "display": "Ramban on Genesis 37:15",
+   "sefaria_ref": "Ramban on Genesis 37:15:1",
+   "kst": false
+  }
+ ],
+ "reading_summaries": [
+  {
+   "reading": "Vayesheb",
+   "torah_summary": "Jacob settles in Canaan, and the story turns to Joseph: the ornamented tunic, the two dreams, and brothers who cannot speak a friendly word to him. Sent to find them, Joseph is directed by a stranger to Dothan, thrown into a pit, and sold down to Egypt. Judah leaves his brothers, and Tamar secures by her own wit the justice owed her. In Potiphar's house Joseph prospers, is falsely accused, and is jailed, where he reads the dreams of Pharaoh's cupbearer and baker. The cupbearer goes free and forgets him. The maftir adds the chieftains' gifts at the dedication of the altar.",
+   "haftarah_summary": "Zechariah sees by night. Four horns that scattered Judah are met by four smiths; a man goes out with a measuring line, and Jerusalem is told it will be a city too full for walls, with the Eternal a wall of fire around it and glory within. Exiles are called home from Babylon. Joshua the High Priest stands in filthy garments, the Accuser is rebuked, and he is clothed afresh and crowned with a pure diadem. Then a golden lampstand with seven lamps and two olive trees, and the word to Zerubbabel: not by might, nor by power, but by My spirit."
+  }
+ ],
+ "parashah_summary": "Jacob settles in Canaan, and the story turns to Joseph: the ornamented tunic, the two dreams, and brothers who cannot speak a friendly word to him. Sent to find them, Joseph is directed by a stranger to Dothan, thrown into a pit, and sold down to Egypt. Judah leaves his brothers, and Tamar secures by her own wit the justice owed her. In Potiphar's house Joseph prospers, is falsely accused, and is jailed, where he reads the dreams of Pharaoh's cupbearer and baker. The cupbearer goes free and forgets him. The maftir adds the chieftains' gifts at the dedication of the altar.",
+ "haftarah_summary": "Zechariah sees by night. Four horns that scattered Judah are met by four smiths; a man goes out with a measuring line, and Jerusalem is told it will be a city too full for walls, with the Eternal a wall of fire around it and glory within. Exiles are called home from Babylon. Joshua the High Priest stands in filthy garments, the Accuser is rebuked, and he is clothed afresh and crowned with a pure diadem. Then a golden lampstand with seven lamps and two olive trees, and the word to Zerubbabel: not by might, nor by power, but by My spirit."
+}
