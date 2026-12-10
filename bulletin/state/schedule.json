@@ -1,15 +1,6 @@
 {
- "written": "2026-12-03",
+ "written": "2026-12-10",
  "bulletins": [
-  {
-   "id": "2026-12-05",
-   "shabbat": true,
-   "cluster": "Hanukkah",
-   "title": "Shabbat 5 December and Hanukkah",
-   "proof_day": "2026-12-03",
-   "send_day": "2026-12-04",
-   "send_moment": "2026-12-04T06:00:00-05:00"
-  },
   {
    "id": "2026-12-12",
    "shabbat": true,
@@ -72,6 +63,15 @@
    "proof_day": "2027-01-21",
    "send_day": "2027-01-22",
    "send_moment": "2027-01-22T06:00:00-05:00"
+  },
+  {
+   "id": "2027-01-30",
+   "shabbat": true,
+   "cluster": "",
+   "title": "Shabbat 30 January",
+   "proof_day": "2027-01-28",
+   "send_day": "2027-01-29",
+   "send_moment": "2027-01-29T06:00:00-05:00"
   }
  ]
 }

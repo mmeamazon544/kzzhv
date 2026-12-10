@@ -1,0 +1,66 @@
+{
+ "plan": {
+  "halakhic_topic": "Zot Hanukkah falling on Shabbat Mikkets (2 Tebet): the two scrolls, the maftir of the eighth nasi carried through to the kindling of the menorah (Num. 7:54\u20138:4), and the Hanukkah haftarah of I Kings 7:40\u201350 that displaces Mikkets's own haftarah \u2014 why the haftarah of Mikkets is in practice almost never read, and the Western Sephardic order for taking out, holding, and reading from the second scroll and for the haftarah blessings on a festival Shabbat",
+  "kst_queries": [
+   "We seem never to read Haftarat Mikketz because it falls on Hanukkah",
+   "Torah reading on Hanukkah, Algerian customs for taking out the scroll",
+   "Connection between the Haftara and Torah readings"
+  ],
+  "sefaria_refs_halakha": [
+   "Mishneh Torah, Prayer and the Priestly Blessing 13:8",
+   "Mishneh Torah, Prayer and the Priestly Blessing 13:9",
+   "Mishneh Torah, Prayer and the Priestly Blessing 13:11",
+   "Mishneh Torah, Prayer and the Priestly Blessing 12:12",
+   "Mishneh Torah, Prayer and the Priestly Blessing 12:13",
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:3"
+  ],
+  "aggadic_topic": "\"And it came to pass at the end of two full years\" (Gen. 41:1): the midrashic reading of \"He set an end to darkness\" (Job 28:3) \u2014 a term was fixed for how long Joseph would sit in the dark of the prison, and when the appointed end came, Pharaoh dreamed; a word for the eighth and last night of Hanukkah, when the lamp stands full and the darkness of Tebet has been given its limit",
+  "sefaria_refs_aggada": [
+   "Bereshit Rabbah 89:1",
+   "Bereshit Rabbah 89:2",
+   "Rashi on Genesis 41:1:1",
+   "Midrash Tanchuma, Miketz 1",
+   "Job 28:3"
+  ]
+ },
+ "halakha_html": "<p>Hanukkah does not set the weekly sidrah aside. The Rambam rules that the cycle of Torah readings gives way for the festivals and for Kippur, when we read a passage that speaks of the day;<sup>1</sup> Hanukkah is not among them, and Mikkets is read whole. Then the second scroll, for the gift of the eighth chieftain and the kindling of the lamps. The Rambam also rules that whoever reads the haftarah reads from the Torah first, and does not begin until the scroll has been rolled closed.<sup>2</sup> He assumes a man; among us the maftir is called from all the adults of the kahal, women and men alike. The eight days themselves are days of gladness and praise, and the lights a mitzvah of the Sages.<sup>3</sup></p><p>The haftarah printed for Mikkets in our humashim is Solomon's dream at Gibeon, and it is almost never heard. Keter Shem Tob records an author who wondered why it was printed at all, since Mikkets nearly always falls on Shabbat Hanukkah. The answer is that the calendar sometimes allows it: when the first day of Hanukkah falls on a Friday, Vayeshev takes the Hanukkah haftarah and Mikkets comes after the lamps are put away. The reading for a second Shabbat of Hanukkah is Hiram's work, for the lampstands, five to the right and five to the left.<sup>4</sup></p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Prayer.and.the.Priestly.Blessing.13:8\">Mishneh Torah, Prayer and the Priestly Blessing 13:8</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Prayer.and.the.Priestly.Blessing.12:13\">Mishneh Torah, Prayer and the Priestly Blessing 12:13</a> &nbsp; 3. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Scroll.of.Esther.and.Hanukkah.3:3\">Mishneh Torah, Scroll of Esther and Hanukkah 3:3</a> &nbsp; 4. Keter Shem Tob, vol. 1, pp. 408\u2013409; vol. 2, p. 526</p>",
+ "aggada_html": "<p>\u201cAnd it came to pass at the end of two full years.\u201d The midrash hears in that opening a verse from Job: a limit is set to darkness.<sup>1</sup> A term was fixed for how long Joseph would sit in the dark of the prison, and when the term was up, Pharaoh dreamed. The dream belongs to Joseph's calendar more than to Pharaoh's. We light the eighth lamp in the first days of Tebet, when the nights are at their longest. Joseph did not know the measure of his darkness while he was inside it. The midrash says there was one, set from the beginning.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Bereshit.Rabbah.89:1\">Bereshit Rabbah 89:1, on Job 28:3</a></p>",
+ "halakha_citations": [
+  {
+   "display": "Mishneh Torah, Prayer and the Priestly Blessing 13:8",
+   "sefaria_ref": "Mishneh Torah, Prayer and the Priestly Blessing 13:8",
+   "kst": false
+  },
+  {
+   "display": "Mishneh Torah, Prayer and the Priestly Blessing 12:13",
+   "sefaria_ref": "Mishneh Torah, Prayer and the Priestly Blessing 12:13",
+   "kst": false
+  },
+  {
+   "display": "Mishneh Torah, Scroll of Esther and Hanukkah 3:3",
+   "sefaria_ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:3",
+   "kst": false
+  },
+  {
+   "display": "Keter Shem Tob, vol. 1, pp. 408\u2013409; vol. 2, p. 526",
+   "sefaria_ref": null,
+   "kst": true
+  }
+ ],
+ "aggada_citations": [
+  {
+   "display": "Bereshit Rabbah 89:1, on Job 28:3",
+   "sefaria_ref": "Bereshit Rabbah 89:1",
+   "kst": false
+  }
+ ],
+ "reading_summaries": [
+  {
+   "reading": "Shabbat Mikkets",
+   "torah_summary": "Pharaoh dreams of seven fat cows and seven gaunt ones, seven full ears and seven scorched, and no one in Egypt can tell him what they mean. The cupbearer finally remembers the Hebrew youth in the prison. Joseph is rushed out, shaved and changed, and says the answer belongs to God. Seven years of plenty, seven of famine, and a plan for the grain. He is set over the land. His brothers come down to buy food and bow before a man they do not recognize. The maftir adds the eighth chieftain's offering and the kindling of the lamps.",
+   "haftarah_summary": "Hiram finishes the bronze work he has been doing for Solomon on the House of the Eternal: the two columns with their capitals, the netting and the four hundred pomegranates, the ten stands and their lavers, the great tank on twelve oxen, the pails and scrapers and bowls. It was cast in earthen molds in the Jordan plain, and so much of it that no one weighed the bronze. Then the gold: the altar, the table for the bread of display, and ten lampstands, five on the right and five on the left before the Shrine."
+  }
+ ],
+ "parashah_summary": "Pharaoh dreams of seven fat cows and seven gaunt ones, seven full ears and seven scorched, and no one in Egypt can tell him what they mean. The cupbearer finally remembers the Hebrew youth in the prison. Joseph is rushed out, shaved and changed, and says the answer belongs to God. Seven years of plenty, seven of famine, and a plan for the grain. He is set over the land. His brothers come down to buy food and bow before a man they do not recognize. The maftir adds the eighth chieftain's offering and the kindling of the lamps.",
+ "haftarah_summary": "Hiram finishes the bronze work he has been doing for Solomon on the House of the Eternal: the two columns with their capitals, the netting and the four hundred pomegranates, the ten stands and their lavers, the great tank on twelve oxen, the pails and scrapers and bowls. It was cast in earthen molds in the Jordan plain, and so much of it that no one weighed the bronze. Then the gold: the altar, the table for the bread of display, and ten lampstands, five on the right and five on the left before the Shrine."
+}
