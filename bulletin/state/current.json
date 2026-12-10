@@ -1,7 +1,7 @@
 {
  "id": "2026-12-12",
  "rev": "20261210T074234",
- "status": "proofed",
+ "status": "approved",
  "title": "Shabbat Mikkets",
  "subject": "Shabbat Mikkets \u00b7 11\u201312 December 2026",
  "proofed_at": "20261210T074234",
@@ -9,5 +9,6 @@
  "send_day": "2026-12-11",
  "send_moment": "2026-12-11T06:00:00-05:00",
  "ask": "For the gold treatment: should only the two lines (the Zot Hannukah announcement and the wish for students) be set apart and moved above the service times, with the Maftir and Haftarah lines staying in the regular announcements? Or should the Maftir/Haftarah lines and \"Services will resume next semester\" move with them?",
- "note": "Marc wants two of this week's announcements \u2014 the Zot Hannukah line and the good wishes to students \u2014 shown in gold and in a special (\"beautiful\") display font, and placed above the service-times block rather than in the usual announcements section lower down. Colour, font choice, and the order of sections in the bulletin, email, and services page are all template/design matters that can't be set from the content files; the announcements file has no way to mark a line as highlighted or to move it out of its section."
+ "note": "Marc wants two of this week's announcements \u2014 the Zot Hannukah line and the good wishes to students \u2014 shown in gold and in a special (\"beautiful\") display font, and placed above the service-times block rather than in the usual announcements section lower down. Colour, font choice, and the order of sections in the bulletin, email, and services page are all template/design matters that can't be set from the content files; the announcements file has no way to mark a line as highlighted or to move it out of its section.",
+ "approved_at": "2026-12-10T07:48:46.928288-05:00"
 }
