@@ -1,11 +1,12 @@
 {
  "id": "2026-12-12",
- "rev": "20261210T003330",
+ "rev": "20261210T072754",
  "status": "proofed",
  "title": "Shabbat Mikkets",
  "subject": "Shabbat Mikkets \u00b7 11\u201312 December 2026",
- "proofed_at": "20261210T003330",
+ "proofed_at": "20261210T072754",
  "proof_day": "2026-12-10",
  "send_day": "2026-12-11",
- "send_moment": "2026-12-11T06:00:00-05:00"
+ "send_moment": "2026-12-11T06:00:00-05:00",
+ "ask": "A few things I had to assume, so please confirm or correct:\n\n1. I took this issue to be for the second Shabbat Hannukah (Zot Hannukah) in Poughkeepsie, and so replaced the old \"No services this week or next week... see you on December 5\" notice. Is that right?\n2. Should the announcement give the calendar date of this Zot Hannukah Shabbat? You hadn't given me one, so I left the date out.\n3. I assumed the usual Shabbat morning schedule in bulletin/service-times.md applies (Berakhot 10:00, Zemirot 10:15, Sha\u1e25rit 10:30, Sefer 11:00, Musaf 12:00, Kiddush 12:30). Any changes for Zot Hannukah - Hallel, candle lighting, or a different Kiddush?\n4. \"Services will resume next semester\" - do you want a date, or the week services return, printed with it?"
 }
