@@ -1,12 +1,13 @@
 {
  "id": "2026-12-12",
- "rev": "20261210T072754",
+ "rev": "20261210T074234",
  "status": "proofed",
  "title": "Shabbat Mikkets",
  "subject": "Shabbat Mikkets \u00b7 11\u201312 December 2026",
- "proofed_at": "20261210T072754",
+ "proofed_at": "20261210T074234",
  "proof_day": "2026-12-10",
  "send_day": "2026-12-11",
  "send_moment": "2026-12-11T06:00:00-05:00",
- "ask": "A few things I had to assume, so please confirm or correct:\n\n1. I took this issue to be for the second Shabbat Hannukah (Zot Hannukah) in Poughkeepsie, and so replaced the old \"No services this week or next week... see you on December 5\" notice. Is that right?\n2. Should the announcement give the calendar date of this Zot Hannukah Shabbat? You hadn't given me one, so I left the date out.\n3. I assumed the usual Shabbat morning schedule in bulletin/service-times.md applies (Berakhot 10:00, Zemirot 10:15, Sha\u1e25rit 10:30, Sefer 11:00, Musaf 12:00, Kiddush 12:30). Any changes for Zot Hannukah - Hallel, candle lighting, or a different Kiddush?\n4. \"Services will resume next semester\" - do you want a date, or the week services return, printed with it?"
+ "ask": "For the gold treatment: should only the two lines (the Zot Hannukah announcement and the wish for students) be set apart and moved above the service times, with the Maftir and Haftarah lines staying in the regular announcements? Or should the Maftir/Haftarah lines and \"Services will resume next semester\" move with them?",
+ "note": "Marc wants two of this week's announcements \u2014 the Zot Hannukah line and the good wishes to students \u2014 shown in gold and in a special (\"beautiful\") display font, and placed above the service-times block rather than in the usual announcements section lower down. Colour, font choice, and the order of sections in the bulletin, email, and services page are all template/design matters that can't be set from the content files; the announcements file has no way to mark a line as highlighted or to move it out of its section."
 }

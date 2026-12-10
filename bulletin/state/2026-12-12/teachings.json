@@ -1,29 +1,31 @@
 {
  "plan": {
-  "halakhic_topic": "The Torah and haftarah of Zot Hanukkah on Shabbat Mikkets (2 Tebet): two scrolls taken out \u2014 six 'olim in Mikkets and the maftir of the eighth day (Num. 7:54\u20138:4), which closes with the kindling of the menorah \u2014 and why the haftarah is I Kings 7:40\u201350, Solomon's lamps and Temple vessels, rather than the haftarah that belongs to Mikkets itself; with the Western Sephardic order for taking out and returning the two scrolls and the reader's part in the maftir and haftarah as recorded in Keter Shem Tob (including Gaguine's observation that Mikkets's own haftarah is almost never heard, since the parashah nearly always falls in Hanukkah)",
+  "halakhic_topic": "Shabbat Zot Hanukkah (2 Tebet) \u2014 the second Shabbat of Hanukkah: two scrolls taken out, seven called to Mikkets and the maftir read from the eighth day of the nesi'im (Num. 7:54\u20138:4), and the haftarah of Hanukkah, Solomon's vessels (I Kings 7:40\u201350), displacing the regular haftarah of Mikkets \u2014 which, as Keter Shem Tob notes, is almost never read in practice; with the Western Sephardic order for taking out and holding the second scroll and the manner of the maftir and the haftarah blessings",
   "kst_queries": [
-   "Torah reading on Hanukkah, taking out the scroll",
    "We seem never to read Haftarat Mikketz because it falls on Hanukkah",
+   "Torah reading on Hanukkah, Algerian customs for taking out the scroll",
    "Connection between the Haftara and Torah readings"
   ],
   "sefaria_refs_halakha": [
    "Mishneh Torah, Prayer and the Priestly Blessing 13:8",
-   "Mishneh Torah, Prayer and the Priestly Blessing 13:9",
    "Mishneh Torah, Prayer and the Priestly Blessing 13:11",
-   "Mishneh Torah, Prayer and the Priestly Blessing 12:12",
-   "Mishneh Torah, Prayer and the Priestly Blessing 12:13",
-   "Mishneh Torah, Scroll of Esther and Hanukkah 3:3"
+   "Mishneh Torah, Prayer and the Priestly Blessing 13:19",
+   "Mishneh Torah, Prayer and the Priestly Blessing 12:5",
+   "Mishneh Torah, Scroll of Esther and Hanukkah 3:2",
+   "Megillah 29b"
   ],
-  "aggadic_topic": "Zot Hanukkah and the end of the maftir: after twelve days of princes' offerings the Torah turns to Aaron and the lamps (Num. 8:1\u20134). The midrash hears Aaron's disappointment at being left out of the dedication offerings and God's answer that his portion \u2014 the kindling and trimming of the lamps \u2014 is greater and more enduring than theirs; Ramban extends the consolation to the lamps of the Hasmoneans, which outlast the altar itself. A word for the eighth day, when the last light is lit and the dedication is complete.",
+  "aggadic_topic": "\"At the end of two full years\" (Gen. 41:1) \u2014 the midrash that reads the opening word mikets through Job 28:3, \"He set an end to the darkness\": a limit was fixed in advance for how long Joseph would sit in the pit of the prison and how long the world would sit in the dark, and when the appointed moment came they rushed him out of the dungeon in a single hour. A word for the eighth night of Hanukkah in the first days of Tebet, the darkest point of the year, when the last and fullest light is kindled.",
   "sefaria_refs_aggada": [
-   "Bamidbar Rabbah 15:6",
-   "Midrash Tanchuma, Beha'alotcha 5",
-   "Rashi on Numbers 8:2:1",
-   "Ramban on Numbers 8:2:1"
+   "Genesis 41:1",
+   "Job 28:3",
+   "Bereshit Rabbah 89:1",
+   "Midrash Tanchuma, Miketz 1",
+   "Rashi on Genesis 41:1:1",
+   "Genesis 41:14"
   ]
  },
- "halakha_html": "<p>The Rambam rules that the yearly cycle of Torah readings gives way on a festival, and that Israel reads on each festival the passage that belongs to it.<sup>1</sup> Hanukkah came from the Sages of that generation, who set these eight days from the twenty-fifth of Kislev as days of gladness and praise, with lamps kindled at the door each night.<sup>2</sup> This Shabbat is the eighth day, Zot Hanukkah, and it falls on Mikkets. Two scrolls are taken out. Six are called to the parashah; the seventh reads the maftir of the eighth day, which ends with Aaron and the lamps. The Rambam asks that whoever chants the haftarah read from the Torah first,<sup>3</sup> and here the haftarah answers the maftir and the season: Solomon's golden lampstands and the vessels of the House.</p><p>Gaguine gives the reason for the two Hanukkah haftarot. On the first Shabbat we read Zechariah's lampstand of gold with its seven lamps, and on the second the work of Hiram, where the lampstands stand five on the right and five on the left.<sup>4</sup> He also takes up the claim that the haftarah printed for Mikkets, Solomon waking from his dream, is never heard, and shows that it is read in the years when the first day of Hanukkah falls on a Friday; he lists them.<sup>5</sup> In our congregation women and men alike are called up and read the haftarah, since the reading belongs to the whole congregation.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Prayer.and.the.Priestly.Blessing.13:8\">Mishneh Torah, Prayer and the Priestly Blessing 13:8</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Scroll.of.Esther.and.Hanukkah.3:3\">Mishneh Torah, Scroll of Esther and Hanukkah 3:3</a> &nbsp; 3. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Prayer.and.the.Priestly.Blessing.12:13\">Mishneh Torah, Prayer and the Priestly Blessing 12:13</a> &nbsp; 4. Keter Shem Tob, vol. 1, p. 409 &nbsp; 5. Keter Shem Tob, vol. 1, p. 408; vol. 2, p. 526</p>",
- "aggada_html": "<p>The maftir ends oddly. Twelve days of gifts from the princes are over, the dedication is counted up, and then Aaron is told to kindle the lamps. The midrash hears what is missing. Eleven tribes brought, Ephraim brought, every prince brought, and Aaron brought nothing, and he said to himself that perhaps his tribe was refused on his account. The Holy One sends word through Moses: do not be afraid, your portion is the greater one, for the offerings hold only while the House stands, and the lamps are forever.<sup>1</sup> The Ramban asks why lamps and not the incense or the service of Kippur, and answers that the midrash is pointing past the menorah of the Sanctuary to the lights of the Hasmoneans, which outlast the altar.<sup>2</sup> On this day the last lights have been kindled and the dedication is complete.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Bamidbar.Rabbah.15:6\">Bamidbar Rabbah 15:6</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Ramban.on.Numbers.8:2:1\">Ramban on Numbers 8:2</a></p>",
+ "halakha_html": "<p>On an ordinary Shabbat the Torah is read straight through, one sidra after the next. The Rambam rules that the cycle gives way to the festivals, when a reading belonging to the day takes its place.<sup>1</sup> This Shabbat keeps both. Two scrolls are taken out, and the second stands beside the reader, held by one of the congregation, until it is wanted. Seven are called to Mikkets. The eighth reads from the second scroll the gift of the eighth chieftain, ending with the lamps of the menorah. Whoever reads for maftir opens the scroll, finds the place, and blesses before and after, as the Rambam describes.<sup>2</sup> Then come the blessings of the haftarah.</p><p>Keter Shem Tob gives the reason for the day's haftarah: on the first Shabbat of Hanukkah we read Zechariah's lampstand of gold with its seven lamps, and on the second Shabbat the vessels Hiram made, where the lampstands stand five to the right and five to the left.<sup>3</sup> The haftarah printed for Mikkets, Solomon waking from his dream, waits. One writer wondered why it is printed at all. Keter Shem Tob answers that in years when the first day of Hanukkah falls on a Friday, Vayesheb is read that Shabbat and Mikkets comes after the festival, and then Solomon's dream is read.<sup>4</sup></p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Prayer.and.the.Priestly.Blessing.13:8\">Mishneh Torah, Prayer and the Priestly Blessing 13:8</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Prayer.and.the.Priestly.Blessing.12:5\">Mishneh Torah, Prayer and the Priestly Blessing 12:5</a> &nbsp; 3. Keter Shem Tob, vol. 1, p. 409 &nbsp; 4. Keter Shem Tob, vol. 1, p. 408, se'if 441</p>",
+ "aggada_html": "<p>Mikets means \"at the end.\" The midrash reads the word through a verse in Job, that an end is set for darkness,<sup>1</sup> and hears in it that a term was fixed for Joseph in advance: how long he would sit in the dark of the prison. When the term was up, Pharaoh dreamed.<sup>2</sup> The Torah tells it quickly after that. They hurried him out of the dungeon, he cut his hair and changed his clothes, and he stood before Pharaoh.<sup>3</sup> We read this on the eighth night of Hanukkah, in the first days of Tebet, when the nights are at their longest and the last lamp is lit.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Job.28:3\">Job 28:3</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Bereshit.Rabbah.89:1\">Bereshit Rabbah 89:1</a> &nbsp; 3. <a href=\"https://www.sefaria.org/Genesis.41:14\">Genesis 41:14</a></p>",
  "halakha_citations": [
   {
    "display": "Mishneh Torah, Prayer and the Priestly Blessing 13:8",
@@ -31,13 +33,8 @@
    "kst": false
   },
   {
-   "display": "Mishneh Torah, Scroll of Esther and Hanukkah 3:3",
-   "sefaria_ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:3",
-   "kst": false
-  },
-  {
-   "display": "Mishneh Torah, Prayer and the Priestly Blessing 12:13",
-   "sefaria_ref": "Mishneh Torah, Prayer and the Priestly Blessing 12:13",
+   "display": "Mishneh Torah, Prayer and the Priestly Blessing 12:5",
+   "sefaria_ref": "Mishneh Torah, Prayer and the Priestly Blessing 12:5",
    "kst": false
   },
   {
@@ -46,30 +43,35 @@
    "kst": true
   },
   {
-   "display": "Keter Shem Tob, vol. 1, p. 408; vol. 2, p. 526",
+   "display": "Keter Shem Tob, vol. 1, p. 408, se'if 441",
    "sefaria_ref": null,
    "kst": true
   }
  ],
  "aggada_citations": [
   {
-   "display": "Bamidbar Rabbah 15:6",
-   "sefaria_ref": "Bamidbar Rabbah 15:6",
+   "display": "Job 28:3",
+   "sefaria_ref": "Job 28:3",
    "kst": false
   },
   {
-   "display": "Ramban on Numbers 8:2",
-   "sefaria_ref": "Ramban on Numbers 8:2:1",
+   "display": "Bereshit Rabbah 89:1",
+   "sefaria_ref": "Bereshit Rabbah 89:1",
+   "kst": false
+  },
+  {
+   "display": "Genesis 41:14",
+   "sefaria_ref": "Genesis 41:14",
    "kst": false
   }
  ],
  "reading_summaries": [
   {
-   "reading": "Mikkets, Genesis 41:1\u201344:17; maftir Numbers 7:54\u20138:4",
-   "torah_summary": "Pharaoh dreams of seven fat cows and seven gaunt ones, seven full ears and seven scorched. No one in Egypt can read the dreams, until the cupbearer remembers the Hebrew youth in the prison. Joseph is rushed from the dungeon, credits God rather than himself, and tells Pharaoh of seven years of plenty and seven of famine. He is set over the land. The famine brings his brothers to buy grain, and he knows them while they do not know him. Simeon is held, Benjamin is brought down, and the silver goblet is found in Benjamin's sack. The maftir of the eighth day carries the gifts of the last princes, the full count of the dedication, the voice Moses hears above the ark, and the command to Aaron about the lamps.",
-   "haftarah_summary": "Hiram finishes the bronze work he has made for Solomon: the two columns and their capitals, the netting and the four hundred pomegranates, the ten stands with their lavers, the great tank resting on twelve oxen, the pails and scrapers and bowls. All of it was cast in earthen molds in the plain of the Jordan, and so much bronze was used that Solomon left it unweighed. Then come the furnishings of gold \u2014 the altar, the table for the bread of display, and ten lampstands before the Shrine, five on the right and five on the left, with their lamps and tongs. The lamps are why this passage is read on the eighth day of Hanukkah."
+   "reading": "Shabbat Mikkets",
+   "torah_summary": "Pharaoh dreams twice, of seven fat cows swallowed by seven gaunt ones and seven full ears swallowed by seven thin ones, and no one in Egypt can tell him what they mean. The cupbearer remembers the Hebrew youth in the prison. Joseph is rushed up from the dungeon, reads the dreams as seven years of plenty and seven of famine, and is set over the land. The famine brings his brothers down to buy grain. He knows them, they do not know him, and he tests them through Simeon, through Benjamin, and finally through the silver goblet hidden in Benjamin's sack. The maftir, from Numbers, is the gift of the eighth chieftain and the lamps of the menorah.",
+   "haftarah_summary": "The haftarah of Hanukkah takes us into Solomon's Temple as the work is finished. Hiram completes the bronze: the two columns with their capitals, the netting and the four hundred pomegranates, the ten stands and their lavers, the great tank on its twelve oxen, cast in the clay ground of the Jordan plain. There is so much of it that the bronze goes unweighed. Then the gold: the altar, the table for the bread of display, and the ten lampstands, five to the right and five to the left before the Shrine. The lamps are why we read it this Shabbat."
   }
  ],
- "parashah_summary": "Pharaoh dreams of seven fat cows and seven gaunt ones, seven full ears and seven scorched. No one in Egypt can read the dreams, until the cupbearer remembers the Hebrew youth in the prison. Joseph is rushed from the dungeon, credits God rather than himself, and tells Pharaoh of seven years of plenty and seven of famine. He is set over the land. The famine brings his brothers to buy grain, and he knows them while they do not know him. Simeon is held, Benjamin is brought down, and the silver goblet is found in Benjamin's sack. The maftir of the eighth day carries the gifts of the last princes, the full count of the dedication, the voice Moses hears above the ark, and the command to Aaron about the lamps.",
- "haftarah_summary": "Hiram finishes the bronze work he has made for Solomon: the two columns and their capitals, the netting and the four hundred pomegranates, the ten stands with their lavers, the great tank resting on twelve oxen, the pails and scrapers and bowls. All of it was cast in earthen molds in the plain of the Jordan, and so much bronze was used that Solomon left it unweighed. Then come the furnishings of gold \u2014 the altar, the table for the bread of display, and ten lampstands before the Shrine, five on the right and five on the left, with their lamps and tongs. The lamps are why this passage is read on the eighth day of Hanukkah."
+ "parashah_summary": "Pharaoh dreams twice, of seven fat cows swallowed by seven gaunt ones and seven full ears swallowed by seven thin ones, and no one in Egypt can tell him what they mean. The cupbearer remembers the Hebrew youth in the prison. Joseph is rushed up from the dungeon, reads the dreams as seven years of plenty and seven of famine, and is set over the land. The famine brings his brothers down to buy grain. He knows them, they do not know him, and he tests them through Simeon, through Benjamin, and finally through the silver goblet hidden in Benjamin's sack. The maftir, from Numbers, is the gift of the eighth chieftain and the lamps of the menorah.",
+ "haftarah_summary": "The haftarah of Hanukkah takes us into Solomon's Temple as the work is finished. Hiram completes the bronze: the two columns with their capitals, the netting and the four hundred pomegranates, the ten stands and their lavers, the great tank on its twelve oxen, cast in the clay ground of the Jordan plain. There is so much of it that the bronze goes unweighed. Then the gold: the altar, the table for the bread of display, and the ten lampstands, five to the right and five to the left before the Shrine. The lamps are why we read it this Shabbat."
 }
