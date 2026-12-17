@@ -1,0 +1,62 @@
+{
+ "plan": {
+  "halakhic_topic": "The Fast of the Tenth of Tebet (Sunday, 20 December) and the shape of its Minha: why the Sages fixed this day among the four fasts of the siege and destruction, that the fast is a summons to teshuvah and not to affliction alone, the fast-day additions to the weekday Ngamidah (Nganeinu in the hazarah) and the priestly blessing at Minha of a public fast \u2014 with the Western Sephardic order of weekday Minha as recorded in Keter Shem Tob, and the promise that these fasts are destined to become days of joy",
+  "kst_queries": [
+   "Weekday Minha \u2014 Hazarah of the Ngamidah",
+   "Weekday Minha \u2014 Origin of the name Minha",
+   "Weekday Minha \u2014 Pitum HaKetoret"
+  ],
+  "sefaria_refs_halakha": [
+   "Mishneh Torah, Fasts 1:1",
+   "Mishneh Torah, Fasts 1:2",
+   "Mishneh Torah, Fasts 1:3",
+   "Mishneh Torah, Fasts 5:1",
+   "Mishneh Torah, Fasts 5:2",
+   "Mishneh Torah, Fasts 5:3"
+  ],
+  "aggadic_topic": "\"Then Judah drew near to him\" (Gen. 44:18) \u2014 the midrashic reading of vayiggash as an approach for battle, for appeasement, and for prayer all at once, and how that one step forward ends in Joseph saying \"Come near to me, I am your brother\"; set beside this week's haftarah, in which the stick of Judah and the stick of Joseph are joined and become one in the prophet's hand \u2014 a word on brothers torn apart and rejoined, read on the Shabbat before the fast that recalls a city divided and besieged",
+  "sefaria_refs_aggada": [
+   "Bereshit Rabbah 93:6",
+   "Bereshit Rabbah 93:8",
+   "Rashi on Genesis 44:18:1",
+   "Rashi on Genesis 45:4:1",
+   "Rashi on Genesis 45:5:1",
+   "Midrash Tanchuma, Vayigash 5"
+  ]
+ },
+ "halakha_html": "<p>On Sunday we keep the Tenth of Tebet, the day Nebuchadnezzar camped against Jerusalem and laid the siege that ended in the burning of the first Temple.<sup>1</sup> The Rambam places it among the four public fasts, and he is clear about why the Sages fixed them. They are there to wake the heart and open the paths of teshuvah, so that we remember the conduct of our ancestors and look honestly at our own.<sup>2</sup> He also warns against the opposite response, which is to shrug and call every calamity a run of bad luck. That way of seeing the world he calls cruelty, because it leaves a person fixed in place.<sup>3</sup> A fast without that turning is only hunger.</p><p>The fast runs from dawn to nightfall. At Minha the Torah is taken out and <em>Vayhal</em> read, the hazzan adds <em>Nganeinu</em> in the repetition of the Ngamidah, and in Western Sephardic practice the kohanim bless the congregation at that service, since Minha of a fast day comes near sunset. Anyone whose health is at stake should eat, and should do so without embarrassment. Those called to the Torah in our congregation are women and men alike.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Fasts.5:2\">Mishneh Torah, Fasts 5:2</a> &nbsp; 2. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Fasts.5:1\">Mishneh Torah, Fasts 5:1</a> &nbsp; 3. <a href=\"https://www.sefaria.org/Mishneh.Torah,.Fasts.1:3\">Mishneh Torah, Fasts 1:3</a></p>",
+ "aggada_html": "<p>\"Then Judah drew near to him.\" The midrash hears three things at once in that one step. Rabbi Yehuda hears a man approaching for battle, Rabbi Nehemya a man approaching to make peace, and the Sages a man approaching to pray. Rabbi Elazar refuses to choose: if it is war, I am coming; if it is appeasement, I am coming; if it is prayer, I am coming.<sup>1</sup> Judah does not know which it will be, and he goes forward anyway. What answers him is Joseph clearing the room and saying, come near to me, I am your brother. The haftarah puts two sticks in Ezekiel's hand, Judah's and Joseph's, and they become one. Brothers torn apart can be joined again.</p>\n<p style=\"font-size:12px; opacity:0.75;\">1. <a href=\"https://www.sefaria.org/Bereshit.Rabbah.93:6\">Bereshit Rabbah 93:6</a></p>",
+ "halakha_citations": [
+  {
+   "display": "Mishneh Torah, Fasts 5:2",
+   "sefaria_ref": "Mishneh Torah, Fasts 5:2",
+   "kst": false
+  },
+  {
+   "display": "Mishneh Torah, Fasts 5:1",
+   "sefaria_ref": "Mishneh Torah, Fasts 5:1",
+   "kst": false
+  },
+  {
+   "display": "Mishneh Torah, Fasts 1:3",
+   "sefaria_ref": "Mishneh Torah, Fasts 1:3",
+   "kst": false
+  }
+ ],
+ "aggada_citations": [
+  {
+   "display": "Bereshit Rabbah 93:6",
+   "sefaria_ref": "Bereshit Rabbah 93:6",
+   "kst": false
+  }
+ ],
+ "reading_summaries": [
+  {
+   "reading": "Shabbat Vayiggash",
+   "torah_summary": "Judah steps up to the Egyptian viceroy and offers himself as a slave in Benjamin's place, telling the whole story of an old father and a lost son. Joseph can hold out no longer. He sends the Egyptians from the room, weeps aloud, and says, I am Joseph your brother, whom you sold into Egypt. He reads his own suffering as God's way of keeping the family alive. Pharaoh welcomes the news and sends wagons. Jacob, promised in a night vision that he will not go down alone, comes to Egypt with seventy souls and settles in Goshen, while Joseph administers the famine.",
+   "haftarah_summary": "Ezekiel is told to take two sticks and write on them. One is for Judah, one for Joseph and Ephraim. He holds them together until they become a single stick in his hand, and when people ask what he is doing, he tells them: the Holy One will gather Israel from every place they have been scattered, bring them home to the hills of Israel, and make them one nation under one king of David's line. The split between the two kingdoms ends. God promises an everlasting covenant of peace, a sanctuary set among them, and the old words, they shall be My people and I will be their God."
+  }
+ ],
+ "parashah_summary": "Judah steps up to the Egyptian viceroy and offers himself as a slave in Benjamin's place, telling the whole story of an old father and a lost son. Joseph can hold out no longer. He sends the Egyptians from the room, weeps aloud, and says, I am Joseph your brother, whom you sold into Egypt. He reads his own suffering as God's way of keeping the family alive. Pharaoh welcomes the news and sends wagons. Jacob, promised in a night vision that he will not go down alone, comes to Egypt with seventy souls and settles in Goshen, while Joseph administers the famine.",
+ "haftarah_summary": "Ezekiel is told to take two sticks and write on them. One is for Judah, one for Joseph and Ephraim. He holds them together until they become a single stick in his hand, and when people ask what he is doing, he tells them: the Holy One will gather Israel from every place they have been scattered, bring them home to the hills of Israel, and make them one nation under one king of David's line. The split between the two kingdoms ends. God promises an everlasting covenant of peace, a sanctuary set among them, and the old words, they shall be My people and I will be their God."
+}
